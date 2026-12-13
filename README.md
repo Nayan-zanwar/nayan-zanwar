@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 
 <!-- Animated Typing Header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=DD0031&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=110&lines=Hi+there%2C+I'm+Nayan+Zanwar+%F0%9F%91%8B;Senior+Angular+%26+Frontend+Lead+%7C+Full-Stack+Architect" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=DD0031&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=110&lines=Hi+there%2C+I'm+Nayan+Zanwar+%F0%9F%91%8B;+%26Senior+Angular+%26+Frontend+Lead+%7C+Full-Stack+Architect" alt="Typing SVG" />
 </a>
 
 ### 🚀 Architecting Scalable Micro-Frontends, High-Performance Angular Ecosystems & Event-Driven Backends
