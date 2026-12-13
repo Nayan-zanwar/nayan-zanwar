@@ -235,26 +235,26 @@ timeline
 
 <div align="center">
   <!-- Live GitHub Rank, Commits, PRs & Stars -->
-  <img height="185em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="185em" src="https://github-readme-stats.vercel.app/api?username=Nayan-zanwar&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github" alt="GitHub Stats" />
   
   <!-- Live Auto-Updating Language Score Chart (TypeScript, HTML, SCSS, JS, Python) -->
-  <img height="185em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&langs_count=10&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="185em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nayan-zanwar&layout=compact&langs_count=10&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
   <!-- Live Coding Streak & Contributions -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nayan-zanwar&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <div align="center">
   <!-- Live Detailed Summary Cards (Productive Time & Repo Stats) -->
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=tokyonight" alt="Profile Details" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_GITHUB_USERNAME&theme=tokyonight" alt="Repos Per Language" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nayan-zanwar&theme=tokyonight" alt="Profile Details" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nayan-zanwar&theme=tokyonight" alt="Repos Per Language" />
 </div>
 
 <div align="center">
   <!-- Live GitHub Trophies (Auto-upgrades from C -> B -> A -> S -> SSS as you code!) -->
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Nayan-zanwar&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies" />
 </div>
 
 ---
